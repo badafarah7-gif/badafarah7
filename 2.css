@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #faf3e8;
+  color: #5f4e3c;
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 240px;
+  background: #ede0cc;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+aside h2 {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  line-height: 1.1;
+}
+
+aside span {
+ color: #6e966f;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 50px 0;
+  flex: 1;
+}
+
+nav a {
+  color: #556050;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 18px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: #afcdb4;
+  transform: translateX(5px);
+}
+
+main {
+  flex: 1;
+  padding: 60px;
+ 
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2.9rem;
+  margin-bottom: 35px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f1c937;
+  animation: fadeUp 0.7s ease both;
+}
+
+.row:nth-child(3) { animation-delay: 0.2s; }
+.row:nth-child(4) { animation-delay: 0.4s; }
+
+.row img {
+  width: 170px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.row:hover img {
+  transform: scale(1.05);
+}
+
+.row div {
+  flex: 1;
+}
+
+.row h3 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.row p {
+  color: #d6c44b;
+  margin-top: 6px;
+}
+
+.btn {
+  background: #96bea0;
+  color: #375545;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 13px 32px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.06);
+}
+
+.next {
+  display: inline-block;
+  margin-top: 35px;
+  color: #6e966f;
+  font-weight: bold;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 991px) {
+  body { flex-direction: column; min-height: auto; }
+
+  aside {
+    width: 100%;
+    padding: 18px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+
+
+  aside h2 { font-size: 1.3rem; }
+  aside h2 br, aside p { display: none; }
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    gap: 6px;
+  }
+
+  nav a { padding: 8px 12px; font-size: 0.85rem; }
+
+  main { padding: 30px 22px; }
+  h1 { font-size: 2rem; }
+
+  .row { gap: 14px; padding: 16px 0; }
+  .row img { width: 90px; height: 70px; }
+}

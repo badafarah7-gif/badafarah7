@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #e6f2fb;
+  color: #5f4e3c;
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 240px;
+  background: #ede0cc;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+aside h2 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+aside span {
+  color: #6e966f;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 50px 0;
+  flex: 1;
+}
+
+nav a {
+  color: #556050;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 18px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: #afcdb4;
+  transform: translateX(5px);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  animation: fadeUp 0.8s ease;
+}
+
+.hero {
+  width: 40%;
+  object-fit: cover;
+}
+
+.text {
+  flex: 1;
+  padding: 70px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.small {
+  color: #6e966f;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 3.8rem;
+  line-height: 1.05;
+  margin: 15px 0;
+}
+
+.rate {
+  color: #e2b718;
+  font-size: 1.1rem;
+}
+
+.desc {
+  color: #28241f;
+  line-height: 1.7;
+  margin: 22px 0 32px;
+  max-width: 420px;
+}
+
+.btn {
+  background: #83b28f;
+  color: #375545;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.next {
+  margin-top: 25px;
+  color: #6e966f;
+  font-weight: bold;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 991px) {
+  body { flex-direction: column; min-height: auto; }
+
+  aside {
+    width: 100%;
+    padding: 18px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  aside h2 { font-size: 1.3rem; }
+  aside h2 br, aside p { display: none; }
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    gap: 6px;
+  }
+
+  nav a { padding: 8px 12px; font-size: 0.85rem; }
+
+  main { flex-direction: column; }
+
+  .hero {
+    width: 100%;
+    height: 320px;
+    object-position: top;
+  }
+
+  .text { padding: 30px 22px; }
+  h1 { font-size: 2.4rem; }
+}
